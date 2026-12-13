@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# Médias lourds (régénérables ou conservés hors git)
+*.mp4
+*.mov
+*.wav
+*.zip
+
+# Claude Code : worktrees et réglages locaux
+.claude/worktrees/
+.claude/settings.local.json
